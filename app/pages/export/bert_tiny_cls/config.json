@@ -1,0 +1,13 @@
+{
+  "model_name": "cointegrated/rubert-tiny2",
+  "hidden_size": 312,
+  "pooling": "cls+mean",
+  "head": {
+    "in": 624,
+    "h1": 256,
+    "h2": 64,
+    "num_labels": 5
+  },
+  "max_length": 256,
+  "unfrozen_layers": 1
+}
